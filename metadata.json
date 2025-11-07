@@ -1,0 +1,5 @@
+{
+  "name": "Spinning Roulette - Huat Ah!",
+  "description": "A 2D spinning roulette wheel that stops at a random number between 1 and 49 after a 5-second spin. Click the 'Huat Ah!' button to try your luck.",
+  "requestFramePermissions": []
+}
